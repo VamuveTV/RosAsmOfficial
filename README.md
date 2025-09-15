@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RosAsm: The Lightweight Win32 Assembly Development Studio (Official page)
 
    A high-speed, no-nonsense assembler with integrated tools for pure low-level coding.
@@ -50,3 +51,6 @@ GPL (To be added)
 ## Acknowledgments
 
 Thanks to contributors like Raymond, JJ, Betov, and AW for their work on FPU enhancements and bug fixes (v2.055b).
+=======
+# RosAsmOfficial
+>>>>>>> 978c9fec8cc40ee3c8f4f082b78e4d92cef3db5b
